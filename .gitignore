@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Testing and development
+.pytest_cache/
+.env
+
+# OS-specific
+.DS_Store
+Thumbs.db
