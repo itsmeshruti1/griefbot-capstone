@@ -184,8 +184,8 @@ git clone https://github.com/itsmeshruti1/Griefbot
 cd Griefbot
 
 # Virtual environment
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate.bat
+python -m venv .venv             #OR:py -m venv .venv 
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 
 # Install dependencies
 pip install -r requirements.txt
