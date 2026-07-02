@@ -181,7 +181,7 @@ GriefBot: Here are organisations that would welcome your sewing machine:
 ```bash
 # Clone
 git clone https://github.com/itsmeshruti1/griefbot-capstone
-cd Griefbot-cap
+cd Griefbot-capstone
 
 # Virtual environment
 python -m venv .venv             #OR:py -m venv .venv 
