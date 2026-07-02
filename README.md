@@ -180,8 +180,8 @@ GriefBot: Here are organisations that would welcome your sewing machine:
 
 ```bash
 # Clone
-git clone https://github.com/itsmeshruti1/Griefbot
-cd Griefbot
+git clone https://github.com/itsmeshruti1/griefbot-capstone
+cd Griefbot-cap
 
 # Virtual environment
 python -m venv .venv             #OR:py -m venv .venv 
@@ -191,8 +191,10 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 # Configure credentials
-cp .env.example .env
+cp .env.example .env                             #Windows: copy .env.example .env
+code .env
 # Edit .env and set: GEMINI_API_KEY=your_key_here
+
 
 # Run the server
 uvicorn app:app --reload --port 8000
